@@ -9,3 +9,5 @@
 
 [Back to Home](https://github.com/dato-Qobuladze/TestTravicCI/wiki/Home) (თუ wiki-ში ერთზე მეტი გვერდი არსებობს, მაშინ  შესაძლებელია ლინკის დადების ფუნქციონალის გამოყენება)
 
+![Insert Image](https://cdn4.iconfinder.com/data/icons/iconsimple-logotypes/512/github-256.png)
+
