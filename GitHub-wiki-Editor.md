@@ -7,5 +7,5 @@
 ### სათაური (h3)
      სათაურის ტექსტი (გამოიწვია კიდიდან 5 space_ით დაშორებამ)
 
-[Back to Home](https://github.com/dato-Qobuladze/TestTravicCI/wiki/Home) (ლინკის დადებას შევძლებთ მაშინ, თუ wiki-ში ერთზე მეტი გვერდი არსებობს)
+[Back to Home](https://github.com/dato-Qobuladze/TestTravicCI/wiki/Home) (თუ wiki-ში ერთზე მეტი გვერდი არსებობს, მაშინ  შესაძლებელია ლინკის დადების ფუნქციონალის გამოყენება)
 
