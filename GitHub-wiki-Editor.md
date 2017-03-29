@@ -5,7 +5,7 @@
 ## სათაური (h2)
     სათაურის ტექსტი (გამოიწვია კოდიდან 4 space-ით დაშორებამ, ეს იგივეა რახ codeblock)
 ### სათაური (h3)
-     სათაურის ტექსტი (გამოიწვია კოდიდან 5 space_ით დაშორებამ)
+     სათაურის ტექსტი (გამოიწვია კოდიდან 5 space_ით დაშორებამ)[^2]
 
 [Back to Home](https://github.com/dato-Qobuladze/TestTravicCI/wiki/Home) (თუ wiki-ში ერთზე მეტი გვერდი არსებობს, მაშინ  შესაძლებელია ლინკის დადების ფუნქციონალის გამოყენება)
 
@@ -38,3 +38,7 @@ ___
 | Cell 1       | Cell 2   | Cell 3        | Cell 4       | Cell 5   | Cell 6        |
 | Cell 7       | Cell 8   | Cell 9        | Cell 10      | Cell 11  | Cell 12       |
 | Cell 13      | Cell 14  | Cell 15       | Cell 16      | Cell 17  | Cell 18       |
+
+
+
+[^2]: This is my awesome footnote.
